@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: MIT-0
+namespace: casa_cloud
+name: localhost
+version: 1.0.0
+readme: README.md
+authors:
+  - Alok Adhao <alokadhao@casacloud.com>
+description: >
+  CasaCloud Localhost — developer machine setup, utilities, and bootstrap tasks
+  intended to run on localhost.
+license: [MIT]
+tags: [localhost, setup, bootstrap, tools, casacloud]
+dependencies: {}
+repository: https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS
+documentation: https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/tree/main/docs
+homepage: https://github.com/Casa-Cloud
+issues: https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/issues
+build_ignore: []

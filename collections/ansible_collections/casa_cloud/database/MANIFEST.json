@@ -1,0 +1,37 @@
+{
+ "collection_info": {
+  "namespace": "casa_cloud",
+  "name": "database",
+  "version": "1.0.0",
+  "authors": [
+   "Alok Adhao <alokadhao@casacloud.com>"
+  ],
+  "readme": "README.md",
+  "tags": [
+   "azure",
+   "database",
+   "sql",
+   "postgres",
+   "data",
+   "casacloud"
+  ],
+  "description": "CasaCloud Database \u2014 provisioning and configuration for SQL, PostgreSQL, and related data services.\n",
+  "license": [
+   "MIT"
+  ],
+  "license_file": null,
+  "dependencies": {},
+  "repository": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS",
+  "documentation": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/tree/main/docs",
+  "homepage": "https://github.com/Casa-Cloud",
+  "issues": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/issues"
+ },
+ "file_manifest_file": {
+  "name": "FILES.json",
+  "ftype": "file",
+  "chksum_type": "sha256",
+  "chksum_sha256": "a72ae3e3f6c258758169cdf15a0fb5f668913e433801d6533e539dfa23de414b",
+  "format": 1
+ },
+ "format": 1
+}

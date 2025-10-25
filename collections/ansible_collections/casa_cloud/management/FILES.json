@@ -1,0 +1,985 @@
+{
+ "files": [
+  {
+   "name": ".",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2dfe1fec2fc4f272ddc982d5443fe265df8a238778eee953bcd9111cf9fcc019",
+   "format": 1
+  },
+  {
+   "name": "meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "meta/runtime.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "37b9793f91585ee1783152acd14903ae174ef67381e6f87fbe391218f5078a29",
+   "format": 1
+  },
+  {
+   "name": "roles",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_grafana_workspace_id_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_grafana_workspace_id_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_grafana_workspace_id_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/get_grafana_workspace_id_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_grafana_workspace_id_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "34960a2f9f4f38077a78c89cdd451a63317428fe482820d38a4d5c5458294425",
+   "format": 1
+  },
+  {
+   "name": "roles/get_grafana_workspace_id_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_grafana_workspace_id_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_grafana_workspace_id_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/get_grafana_workspace_id_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_grafana_workspace_id_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c4761faa1ad9ac7dfe4091ad43d432c0e684c61fc11c7863838474fde938d2a2",
+   "format": 1
+  },
+  {
+   "name": "roles/get_grafana_workspace_id_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_monitor_workspace_id_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_monitor_workspace_id_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_monitor_workspace_id_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/get_monitor_workspace_id_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_monitor_workspace_id_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "366c8e220632fc12f1b8e35413fe2235d28c2efb986c7bc2ce7f68739686586d",
+   "format": 1
+  },
+  {
+   "name": "roles/get_monitor_workspace_id_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_monitor_workspace_id_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_monitor_workspace_id_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/get_monitor_workspace_id_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_monitor_workspace_id_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a1dd27a186b891465b5bae893c478c42eb5e34f8696dbb9d4159ad446f7697d5",
+   "format": 1
+  },
+  {
+   "name": "roles/get_monitor_workspace_id_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_azure_container_registry_id_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_azure_container_registry_id_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_azure_container_registry_id_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/get_azure_container_registry_id_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_azure_container_registry_id_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "7c7c109521a40b27608a58ea8021d469ef875ac842f511d7d495acbc9f6eca08",
+   "format": 1
+  },
+  {
+   "name": "roles/get_azure_container_registry_id_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_azure_container_registry_id_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_azure_container_registry_id_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/get_azure_container_registry_id_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_azure_container_registry_id_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2820e4fcf6825fd9a1c573a4f3c99571dc898ccbf8b02213d28dbcc8170a5b4b",
+   "format": 1
+  },
+  {
+   "name": "roles/get_azure_container_registry_id_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_log_workspace_id_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_log_workspace_id_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_log_workspace_id_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/get_log_workspace_id_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_log_workspace_id_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "39722a6c2aabb0c42831c2e57dab921c9df9d364a6481654ab566e14d89b1831",
+   "format": 1
+  },
+  {
+   "name": "roles/get_log_workspace_id_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_log_workspace_id_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_log_workspace_id_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/get_log_workspace_id_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_log_workspace_id_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5ea5e403d9551aff7a891a75c5e412faa4f4f1ad92e5a03e3190d249b0da283a",
+   "format": 1
+  },
+  {
+   "name": "roles/get_log_workspace_id_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_grafana_workspace_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_grafana_workspace_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_grafana_workspace_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/create_grafana_workspace_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_grafana_workspace_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "bbd5d01f962e95afe588e85cdb822de3818c4f46e4cb7848d479fafd14d611e1",
+   "format": 1
+  },
+  {
+   "name": "roles/create_grafana_workspace_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_grafana_workspace_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_grafana_workspace_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/create_grafana_workspace_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_grafana_workspace_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "109049b4e52d17821d8c89e859b18ae9e7f534664d1ee735d924bd79b1e37001",
+   "format": 1
+  },
+  {
+   "name": "roles/create_grafana_workspace_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_user_details_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_user_details_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_user_details_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/get_user_details_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_user_details_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e943f6e6970de35da65ee00484a45347878ba1a658935fe3792c7149c2b957f1",
+   "format": 1
+  },
+  {
+   "name": "roles/get_user_details_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_user_details_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_user_details_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/get_user_details_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_user_details_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "31e32619a8da097952371d3bf5710ffeeb8c2ed945c400f280ff75aeb21068cb",
+   "format": 1
+  },
+  {
+   "name": "roles/get_user_details_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_log_workspace_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_log_workspace_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_log_workspace_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/create_log_workspace_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_log_workspace_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1dd483b026d940ec47ee6e7711ee4dc864ae05a993e332d62ef3f3a5f7f48f2c",
+   "format": 1
+  },
+  {
+   "name": "roles/create_log_workspace_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_log_workspace_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_log_workspace_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/create_log_workspace_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_log_workspace_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "234ee99da5e3e94c1dc68763a9d76a0b7c59969612c583e38cee2e6f72248852",
+   "format": 1
+  },
+  {
+   "name": "roles/create_log_workspace_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_azure_container_registry_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_azure_container_registry_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_azure_container_registry_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/create_azure_container_registry_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_azure_container_registry_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1c62eb21679ef94ef9813a66fa888bc281cfc55ee81f20c2e7aabd51480db80a",
+   "format": 1
+  },
+  {
+   "name": "roles/create_azure_container_registry_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_azure_container_registry_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_azure_container_registry_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/create_azure_container_registry_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_azure_container_registry_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "356420fef2f8bfd3dc5d68a8e721172361c9da7cf4b0acb7d72dff562bbe0eaf",
+   "format": 1
+  },
+  {
+   "name": "roles/create_azure_container_registry_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_user_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_user_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_user_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/create_user_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_user_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "01ea878adb0210730283a3835d732169e521f431156034817c042f288a85c52f",
+   "format": 1
+  },
+  {
+   "name": "roles/create_user_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_user_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_user_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/create_user_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_user_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2c06f1f2a6da28f3ce86d51803ba1a4e2d2bea0261f5c74ff987989e7a854ff8",
+   "format": 1
+  },
+  {
+   "name": "roles/create_user_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/login_azure_container_registry_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/login_azure_container_registry_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/login_azure_container_registry_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/login_azure_container_registry_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/login_azure_container_registry_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "0ddf0a79c4c8b252cb5cefa1bc64d7241dff84e443d9aac5596f8e2904532ff8",
+   "format": 1
+  },
+  {
+   "name": "roles/login_azure_container_registry_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/login_azure_container_registry_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/login_azure_container_registry_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/login_azure_container_registry_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/login_azure_container_registry_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "feb6f66fe10c0c17ca5196e8ba6486e28d2230515245faed1f703375dfb50ded",
+   "format": 1
+  },
+  {
+   "name": "roles/login_azure_container_registry_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/delete_user_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/delete_user_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/delete_user_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/delete_user_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/delete_user_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "739b1302d514aac5ea1436072adc1437d20f0292662fe34d26f21049cb5ac94e",
+   "format": 1
+  },
+  {
+   "name": "roles/delete_user_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/delete_user_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/delete_user_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/delete_user_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/delete_user_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "404f71e3dc3c8763d217397a03a7aae8ffb98953da67764e24fa1f1263e29472",
+   "format": 1
+  },
+  {
+   "name": "roles/delete_user_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_monitor_workspace_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_monitor_workspace_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_monitor_workspace_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/create_monitor_workspace_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_monitor_workspace_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c07793cf9f75ed65e51f452b7c9ed79d1823ea16ed08f48ba595f23232624918",
+   "format": 1
+  },
+  {
+   "name": "roles/create_monitor_workspace_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_monitor_workspace_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_monitor_workspace_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/create_monitor_workspace_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_monitor_workspace_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f3499a494ce764d4bf41120d13055a90f622b34868b092b15df52fbbe03c0957",
+   "format": 1
+  },
+  {
+   "name": "roles/create_monitor_workspace_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5d65d8dee6ddf80076bccecb2d6d3abe8eff5b1144d1077b93a15fb593b15008",
+   "format": 1
+  }
+ ],
+ "format": 1
+}

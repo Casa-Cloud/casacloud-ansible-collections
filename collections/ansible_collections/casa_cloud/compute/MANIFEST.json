@@ -1,0 +1,36 @@
+{
+ "collection_info": {
+  "namespace": "casa_cloud",
+  "name": "compute",
+  "version": "1.0.0",
+  "authors": [
+   "Alok Adhao <alokadhao@casacloud.com>"
+  ],
+  "readme": "README.md",
+  "tags": [
+   "azure",
+   "compute",
+   "vm",
+   "scale",
+   "casacloud"
+  ],
+  "description": "CasaCloud Compute \u2014 VM provisioning, scaling, images, and compute-related operations in Azure.\n",
+  "license": [
+   "MIT"
+  ],
+  "license_file": null,
+  "dependencies": {},
+  "repository": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS",
+  "documentation": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/tree/main/docs",
+  "homepage": "https://github.com/Casa-Cloud",
+  "issues": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/issues"
+ },
+ "file_manifest_file": {
+  "name": "FILES.json",
+  "ftype": "file",
+  "chksum_type": "sha256",
+  "chksum_sha256": "b16c8e16ba206782407547a39747bbc47734d1807ec14704b7c43e03eee767da",
+  "format": 1
+ },
+ "format": 1
+}

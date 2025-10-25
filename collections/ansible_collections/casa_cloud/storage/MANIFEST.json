@@ -1,0 +1,37 @@
+{
+ "collection_info": {
+  "namespace": "casa_cloud",
+  "name": "storage",
+  "version": "1.0.0",
+  "authors": [
+   "Alok Adhao <alokadhao@casacloud.com>"
+  ],
+  "readme": "README.md",
+  "tags": [
+   "azure",
+   "storage",
+   "blob",
+   "files",
+   "disks",
+   "casacloud"
+  ],
+  "description": "CasaCloud Storage \u2014 storage accounts, containers, shares, and IDs to support app and data workloads.\n",
+  "license": [
+   "MIT"
+  ],
+  "license_file": null,
+  "dependencies": {},
+  "repository": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS",
+  "documentation": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/tree/main/docs",
+  "homepage": "https://github.com/Casa-Cloud",
+  "issues": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/issues"
+ },
+ "file_manifest_file": {
+  "name": "FILES.json",
+  "ftype": "file",
+  "chksum_type": "sha256",
+  "chksum_sha256": "d469f87058e8f8cfd57a6ef4a70e4e714a2357993f847a2ba5ca42d2f59814c1",
+  "format": 1
+ },
+ "format": 1
+}

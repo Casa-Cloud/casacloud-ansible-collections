@@ -1,0 +1,116 @@
+# ------------------------------------------------------------------------------
+# Owner: Alok Adhao
+# Repository: https://github.com/Casa-Cloud
+# Description: This file is part of the Casa-Cloud project ansible-azure
+# Created: 2025-04-13
+# License: MIT
+# ------------------------------------------------------------------------------
+
+---
+- name: Print cloud_element
+  ansible.builtin.debug:
+    var: cloud_element
+
+- name: "Check Mandatory Variables are defined"
+  ansible.builtin.assert:
+    that: 
+      - ansible_facts_output_var is defined
+      - cloud_element is defined
+    success_msg: All madatory variables for this role are defined
+    fail_msg: Missing mandatory variable(s) to execute the role. 
+
+
+- name: Assert mandatory variables are defined
+  ansible.builtin.assert:
+    that:
+    - cloud_element.containerRegistryName is defined
+    success_msg: All mandatory variables for this role are present
+    fail_msg: Missing mandatory variable(s) for this role
+
+- name: az account show with become true
+  ansible.builtin.command: >
+     az account show
+  register: account_show
+- name: Print account_show
+  debug:
+    msg: "{{ account_show.stdout }}"
+
+- name: az account show with become true
+  ansible.builtin.command: >
+     id
+  register: whoami
+- name: Print whoami
+  debug:
+    msg: "{{ whoami }}"
+
+- name: Add access
+  ansible.builtin.shell: |
+    sudo usermod -aG docker AzDevOps
+    cd ~
+    newgrp docker
+  register: usermod_output
+- name: Print command output
+  debug:
+    var: usermod_output
+
+- name: az account show with become true
+  ansible.builtin.command: >
+     id
+  register: whoami
+- name: Print whoami
+  debug:
+    msg: "{{ whoami }}"
+
+- name: Use newgrp docker before docker push
+  shell: |
+    az account show
+  register: azacShow
+- name: Print azacShow
+  debug:
+    msg: "{{ azacShow }}"
+
+# - name: Use newgrp docker before docker push
+#   shell: |
+#     az acr list
+#   register: whoami
+- name: Print whoami
+  debug:
+    msg: "{{ whoami }}"
+
+- name: az account show with become true
+  ansible.builtin.command: >
+     az acr login --name casaacr02 --expose-token --output tsv --query accessToken
+  register: acr_login_token
+  become: true
+- name: Print acr_login_token
+  debug:
+    msg: "{{ acr_login_token }}"
+- name: Login to ACR using captured token
+  become: true
+  ansible.builtin.shell: |
+    echo "{{ acr_login_token.stdout }}" | docker login casaacr02.azurecr.io -u 00000000-0000-0000-0000-000000000000 --password-stdin
+  register: acr_login
+- name: Print acr_login
+  debug:
+    msg: "{{ acr_login }}"
+
+
+# - name: Login to Azure Container Registry
+#   ansible.builtin.command: >
+#      az acr login --name {{ cloud_element.containerRegistryName }}
+#   register: acr_login
+
+- name: Fail to login to Azure Container Registry
+  fail:
+    msg: "Fail to login to Azure Container Registry"
+  when: acr_login.rc != 0
+
+- name: Print success message
+  debug:
+    msg: "ACR login successful"
+  when: acr_login.rc == 0
+
+- name: Set result
+  ansible.builtin.set_fact:
+    cacheable: true
+    "{{ ansible_facts_output_var | mandatory }}": "{{ acr_login.stdout }}"

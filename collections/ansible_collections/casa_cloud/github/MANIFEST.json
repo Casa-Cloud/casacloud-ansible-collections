@@ -1,0 +1,36 @@
+{
+ "collection_info": {
+  "namespace": "casa_cloud",
+  "name": "github",
+  "version": "1.0.0",
+  "authors": [
+   "Alok Adhao <alokadhao@casacloud.com>"
+  ],
+  "readme": "README.md",
+  "tags": [
+   "github",
+   "git",
+   "repo",
+   "automation",
+   "casacloud"
+  ],
+  "description": "CasaCloud GitHub \u2014 repository automation, cloning, and CI helper roles.\n",
+  "license": [
+   "MIT"
+  ],
+  "license_file": null,
+  "dependencies": {},
+  "repository": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS",
+  "documentation": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/tree/main/docs",
+  "homepage": "https://github.com/Casa-Cloud",
+  "issues": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/issues"
+ },
+ "file_manifest_file": {
+  "name": "FILES.json",
+  "ftype": "file",
+  "chksum_type": "sha256",
+  "chksum_sha256": "862c050a4a6997bfff1d8921d3e1b2becb7c5e9ab4027a08ae05b2921b13114b",
+  "format": 1
+ },
+ "format": 1
+}

@@ -1,0 +1,36 @@
+{
+ "collection_info": {
+  "namespace": "casa_cloud",
+  "name": "core",
+  "version": "1.0.0",
+  "authors": [
+   "Alok Adhao <alokadhao@casacloud.com>"
+  ],
+  "readme": "README.md",
+  "tags": [
+   "azure",
+   "core",
+   "bootstrap",
+   "rg",
+   "casacloud"
+  ],
+  "description": "CasaCloud Core \u2014 foundational roles like Azure login, credentials handling, resource group lifecycle, and common bootstrap tasks.\n",
+  "license": [
+   "MIT"
+  ],
+  "license_file": null,
+  "dependencies": {},
+  "repository": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS",
+  "documentation": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/tree/main/docs",
+  "homepage": "https://github.com/Casa-Cloud",
+  "issues": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/issues"
+ },
+ "file_manifest_file": {
+  "name": "FILES.json",
+  "ftype": "file",
+  "chksum_type": "sha256",
+  "chksum_sha256": "d58872ab8e8d62a64e36f4acdd6c871f224c887e63a1ed960ffe54d3c8632419",
+  "format": 1
+ },
+ "format": 1
+}

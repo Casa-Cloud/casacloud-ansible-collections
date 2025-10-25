@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: MIT-0
+namespace: casa_cloud
+name: analytics
+version: 1.0.0
+readme: README.md
+authors:
+  - Alok Adhao <alokadhao@casacloud.com>
+description: >
+  CasaCloud Analytics — roles and utilities for analytics workloads, dashboards,
+  and insights (e.g., Log Analytics/KQL helpers).
+license: [MIT]
+tags: [azure, analytics, monitoring, insights, log_analytics, casacloud]
+dependencies: {}
+repository: https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS
+documentation: https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/tree/main/docs
+homepage: https://github.com/Casa-Cloud
+issues: https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/issues
+build_ignore: []

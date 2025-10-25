@@ -1,0 +1,20 @@
+
+---
+
+### 4️⃣ Create a `playbooks/sample_infra_playbook.yml`
+---
+- name: Deploy basic Azure infra
+  hosts: localhost
+  gather_facts: false
+  tasks:
+    - name: Login to Azure
+      ansible.builtin.include_role:
+        name: casa_cloud.core.login_azure_001
+
+    - name: Create Resource Group
+      ansible.builtin.include_role:
+        name: casa_cloud.core.create_rg_001
+
+    - name: Create AKS Cluster
+      ansible.builtin.include_role:
+        name: casa_cloud.containers.create_aks_001

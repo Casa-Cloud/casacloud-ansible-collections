@@ -1,0 +1,37 @@
+{
+ "collection_info": {
+  "namespace": "casa_cloud",
+  "name": "analytics",
+  "version": "1.0.0",
+  "authors": [
+   "Alok Adhao <alokadhao@casacloud.com>"
+  ],
+  "readme": "README.md",
+  "tags": [
+   "azure",
+   "analytics",
+   "monitoring",
+   "insights",
+   "log_analytics",
+   "casacloud"
+  ],
+  "description": "CasaCloud Analytics \u2014 roles and utilities for analytics workloads, dashboards, and insights (e.g., Log Analytics/KQL helpers).\n",
+  "license": [
+   "MIT"
+  ],
+  "license_file": null,
+  "dependencies": {},
+  "repository": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS",
+  "documentation": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/tree/main/docs",
+  "homepage": "https://github.com/Casa-Cloud",
+  "issues": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/issues"
+ },
+ "file_manifest_file": {
+  "name": "FILES.json",
+  "ftype": "file",
+  "chksum_type": "sha256",
+  "chksum_sha256": "c7c303ced999632388a9aa00f2bea5893df6e3fb8fffe2fd1924219eb9c79031",
+  "format": 1
+ },
+ "format": 1
+}

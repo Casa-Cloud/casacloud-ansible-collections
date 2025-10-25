@@ -1,0 +1,36 @@
+{
+ "collection_info": {
+  "namespace": "casa_cloud",
+  "name": "docker",
+  "version": "1.0.0",
+  "authors": [
+   "Alok Adhao <alokadhao@casacloud.com>"
+  ],
+  "readme": "README.md",
+  "tags": [
+   "docker",
+   "containers",
+   "build",
+   "push",
+   "casacloud"
+  ],
+  "description": "CasaCloud Docker \u2014 Docker build, tag, push, and local container workflows.\n",
+  "license": [
+   "MIT"
+  ],
+  "license_file": null,
+  "dependencies": {},
+  "repository": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS",
+  "documentation": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/tree/main/docs",
+  "homepage": "https://github.com/Casa-Cloud",
+  "issues": "https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/issues"
+ },
+ "file_manifest_file": {
+  "name": "FILES.json",
+  "ftype": "file",
+  "chksum_type": "sha256",
+  "chksum_sha256": "28e20979188ef1c7c85c3576df3e05c6bf199a689ecbe499c491e36858c3744a",
+  "format": 1
+ },
+ "format": 1
+}

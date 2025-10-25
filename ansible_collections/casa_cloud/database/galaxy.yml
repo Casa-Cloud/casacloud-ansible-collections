@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: MIT-0
+namespace: casa_cloud
+name: database
+version: 1.0.0
+readme: README.md
+authors:
+  - Alok Adhao <alokadhao@casacloud.com>
+description: >
+  CasaCloud Database — provisioning and configuration for SQL, PostgreSQL,
+  and related data services.
+license: [MIT]
+tags: [azure, database, sql, postgres, data, casacloud]
+dependencies: {}
+repository: https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS
+documentation: https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/tree/main/docs
+homepage: https://github.com/Casa-Cloud
+issues: https://github.com/Casa-Cloud/CASACLOUD-ANSIBLE-COLLECTIONS/issues
+build_ignore: []

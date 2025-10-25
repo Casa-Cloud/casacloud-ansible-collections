@@ -1,0 +1,460 @@
+{
+ "files": [
+  {
+   "name": ".",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2dfe1fec2fc4f272ddc982d5443fe265df8a238778eee953bcd9111cf9fcc019",
+   "format": 1
+  },
+  {
+   "name": "meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "meta/runtime.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "37b9793f91585ee1783152acd14903ae174ef67381e6f87fbe391218f5078a29",
+   "format": 1
+  },
+  {
+   "name": "roles",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_aks_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_aks_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_aks_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "0b1874031e69162fa9462736b9ceabb25696c28af637b46ba45208aecf36567e",
+   "format": 1
+  },
+  {
+   "name": "roles/create_aks_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_aks_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a76745d8293c444fd5860768c6c3fe666fec3d345c135505f37bddb9f246240c",
+   "format": 1
+  },
+  {
+   "name": "roles/create_aks_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_aks_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_aks_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/create_aks_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_aks_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "8ff6dd60ce1d736f1aaeaf07a2999fe8f3e239bb5307b94da66ab7c4f2e9aa87",
+   "format": 1
+  },
+  {
+   "name": "roles/create_aks_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_aks_001/files",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/create_aks_001/files/data_collection_settings.json",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "3fd687c594cf6ab4e1f75343f16181de2d7eb8de7af0c0e7ff3b3af6b249c67b",
+   "format": 1
+  },
+  {
+   "name": "roles/login_aks_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/login_aks_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/login_aks_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/login_aks_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/login_aks_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6ef01a315b3585eb92ee390a73602cc4dc13689587f09baff0cfe2a027d9f257",
+   "format": 1
+  },
+  {
+   "name": "roles/login_aks_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/login_aks_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/login_aks_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/login_aks_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/login_aks_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "097da57db0e6ef6bec804597b544663f559ddf1b2929f91804ea4f1eb0133881",
+   "format": 1
+  },
+  {
+   "name": "roles/login_aks_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/check_aks_access_to_acr_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/check_aks_access_to_acr_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/check_aks_access_to_acr_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/check_aks_access_to_acr_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/check_aks_access_to_acr_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c843839ea305168fb1be886c07d77a6c44141410d7b023feee35fb754c8ae508",
+   "format": 1
+  },
+  {
+   "name": "roles/check_aks_access_to_acr_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/check_aks_access_to_acr_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/check_aks_access_to_acr_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/check_aks_access_to_acr_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/check_aks_access_to_acr_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "76d20b62d709bd3fe003135ae125d9ceb5ff287d78332719660dafa66391ca63",
+   "format": 1
+  },
+  {
+   "name": "roles/check_aks_access_to_acr_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_id_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_id_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_id_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_id_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_id_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "abc03313b9c03c6e159f659f6b82f62cd4f142f0506494420f4f706c0171c4aa",
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_id_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_id_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_id_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_id_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_id_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2b258a05643428ff2e0785770c63aa9cafc31744f5766220f4ecfabf73fa73e1",
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_id_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_kubelet_identity_clientid_001",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_kubelet_identity_clientid_001/vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_kubelet_identity_clientid_001/vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fa0bc393fb37658efe543ce9b87448e492bff49aa7484adafae92533da693745",
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_kubelet_identity_clientid_001/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_kubelet_identity_clientid_001/tasks/main.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "0a3ba1b8dc92a1d7dc31bdf7d1471725e5f1ec8ae82b40e792fb4d57805c7a74",
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_kubelet_identity_clientid_001/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_kubelet_identity_clientid_001/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_kubelet_identity_clientid_001/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f1020b5e2ee48f9cba5f63a4929b1270f9177d4a285d056ff805b7982fed883",
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_kubelet_identity_clientid_001/docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_kubelet_identity_clientid_001/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d4e26a12d4da72b7e8320bd0fe5740f1fc5cc5f0fc0cb46af6d4c3d44d554000",
+   "format": 1
+  },
+  {
+   "name": "roles/get_aks_kubelet_identity_clientid_001/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5a328cac328a870cfb655ca14fa946eb0b6c66ea5e68742936038d8d214da366",
+   "format": 1
+  }
+ ],
+ "format": 1
+}
